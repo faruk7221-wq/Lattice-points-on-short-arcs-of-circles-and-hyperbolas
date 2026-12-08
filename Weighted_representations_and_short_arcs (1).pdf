@@ -1,0 +1,1387 @@
+%PDF-1.4
+%ª≠¿ﬁ
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/Names<</EmbeddedFiles<</Names[(Content Credentials) 23 0 R(Weighted_representations_and_short_arcs.tex) 20 0 R]>>>>/AF[23 0 R]>>
+endobj
+2 0 obj
+<</Type/Pages/Count 6/Kids[8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R]>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Roman/Encoding/WinAnsiEncoding>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Italic/Encoding/WinAnsiEncoding>>
+endobj
+5 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Bold/Encoding/WinAnsiEncoding>>
+endobj
+6 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Symbol>>
+endobj
+7 0 obj
+<</Length 7218>>stream
+BT /F3 18 Tf 1 0 0 1 122.51 765 Tm (Weighted representations by quadratic forms) Tj ET
+BT /F3 18 Tf 1 0 0 1 179.25 741 Tm (and lattice points on short arcs) Tj ET
+BT /F1 12 Tf 1 0 0 1 266.01 712 Tm (Faruk Temur) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 680 Tm (Abstract. We study weighted representations of integers by quadratic forms and the) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 662.6 Tm (concentration of lattice points on circles and hyperbolas. A fixed-exponent case of Vojta\222s) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 645.2 Tm (generalized abc conjecture on five copies of the projective line gives the weighted estimate for) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 627.8 Tm (every ) Tj ET
+BT /F4 11.1 Tf 1 0 0 1 111.43 627.8 Tm (l) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 117.52 627.8 Tm ( > 0, uniformly in the represented integer and in the shift. Classical abc over Q gives the) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 610.4 Tm (same result for integers of sufficiently small radical. Under Vojta\222s conjecture we obtain) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 593 Tm (bounded counts on arbitrary arcs of both conics and a uniform bound for divisors in) Tj ET
+BT /F1 11.1 Tf 1 0 0 1 84 575.6 Tm (multiplicatively short intervals at every location.) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 257.22 543.2 Tm (1. Introduction) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 520.2 Tm (For integers a, N, ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 157.01 520.2 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 162.3 520.2 Tm (, where ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 200.78 520.2 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 207.39 520.2 Tm (a is nonsquare, consider the sum over all integer pairs \(m,n\)) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 502.8 Tm (satisfying am) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 134.6 508.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 138.94 502.8 Tm ( + n) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 157.78 508.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 162.12 502.8 Tm ( = N and m ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 219.46 502.8 Tm (\271) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 226.07 502.8 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 229.08 502.8 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 234.37 502.8 Tm (,) Tj ET
+BT /F1 12 Tf 1 0 0 1 241.93 476.4 Tm (S) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 248.6 473.28 Tm (a,) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 254.6 473.28 Tm (l) Tj ET
+BT /F1 12 Tf 1 0 0 1 259.34 476.4 Tm (\(N,) Tj ET
+BT /F4 12 Tf 1 0 0 1 275 476.4 Tm (t) Tj ET
+BT /F1 12 Tf 1 0 0 1 280.27 476.4 Tm (\) = ) Tj ET
+BT /F4 12 Tf 1 0 0 1 297.03 476.4 Tm (\345) Tj ET
+BT /F1 12 Tf 1 0 0 1 305.59 476.4 Tm ( |m ) Tj ET
+BT /F4 12 Tf 1 0 0 1 323.33 476.4 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 329.91 476.4 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 332.91 476.4 Tm (t) Tj ET
+BT /F1 12 Tf 1 0 0 1 338.18 476.4 Tm (|) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 340.58 481.8 Tm (-l) Tj ET
+BT /F1 12 Tf 1 0 0 1 350.07 476.4 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 456.4 Tm (In [4, Theorem 3] we proved boundedness independently of N and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 393.94 456.4 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 399.23 456.4 Tm ( for ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 419.31 456.4 Tm (l) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 425.92 456.4 Tm ( > 1/2. Even for) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 439 Tm (circles the shift is essential. Translating m in the polynomial m) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 372.91 444.42 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 377.25 439 Tm ( + 2jm + n) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 427.67 444.42 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 432.01 439 Tm ( produces a circle) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 421.6 Tm (of radius j with the weight centered at m = j. Moreover, for a < 0 a single level set can have) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 404.2 Tm (infinitely many integral points.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 379.8 Tm (Write rad b for the product of the distinct positive prime divisors of a nonzero integer b, with) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 362.4 Tm (rad\(\2611\) = 1.) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 338 Tm (Theorem 1. Let ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 146.31 338 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 152.93 338 Tm (a be nonsquare and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 251.33 338 Tm (l) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 257.94 338 Tm ( > 0. Under A) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 325.32 334.87 Tm (5) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 329.65 338 Tm (\(1/128\), defined in Section 2, S) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 478.59 334.87 Tm (a,) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 485.1 334.87 Tm (l) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 489.86 338 Tm (\(N,) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 504.92 338 Tm (t) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 510.21 338 Tm (\)) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 320.6 Tm (is bounded in terms of a and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 210.25 320.6 Tm (l) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 216.87 320.6 Tm ( for all integers N and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 326.67 320.6 Tm (t) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 331.95 320.6 Tm (. Under classical abc over Q the same) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 303.2 Tm (bound holds for N = 0 and for the family rad |N| ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 307.04 303.2 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 313.65 303.2 Tm ( |N|) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 331.33 308.62 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 336.09 303.2 Tm (, for each fixed 0 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 420.43 303.2 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 427.04 303.2 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 430.06 303.2 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 436.67 303.2 Tm ( < 1/4, with an) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 285.8 Tm (additional dependence on ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 197.51 285.8 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 204.13 285.8 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 261.4 Tm (The second assertion includes every fifth power. The first assertion uses a single) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 244 Tm (five-dimensional inequality at one fixed exponent. Deriving the full weighted estimate from) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 226.6 Tm (classical abc over Q remains an open step in this argument.) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 202.2 Tm (Theorem 2. Assume Vojta\222s conjecture [5, Conjecture 2.3]. Let C > 0 and 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 449.42 202.2 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 456.68 202.2 Tm ( < 1/2. For) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 184.8 Tm (every positive integer N, each connected arc of Euclidean length at most C N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 442.16 190.22 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 447.4 184.8 Tm ( on either x) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 501.95 190.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 506.28 184.8 Tm ( +) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 167.4 Tm (y) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 75.35 172.82 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 79.69 167.4 Tm ( = N or xy = N contains a bounded number of lattice points, with a constant depending only) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 150 Tm (on ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 85.06 150 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 92.33 150 Tm ( and C.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 125.6 Tm (For the circle this is the arbitrary-arc statement in [1] and [4, Conjecture 3]. On the hyperbola) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 108.2 Tm (we obtain a short-divisor-interval estimate also covering intervals far from the diagonal.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 90.8 Tm (Compare [2].) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (1) Tj ET
+
+endstream 
+endobj
+8 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 7 0 R>>
+endobj
+9 0 obj
+<</Length 9073>>stream
+BT /F1 8 Tf 1 0 0 1 203.06 797 Tm (WEIGHTED REPRESENTATIONS AND SHORT ARCS) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 756 Tm (Theorem 3. Assume Vojta\222s conjecture. For C, ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 297.59 756 Tm (d) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 303.54 756 Tm ( > 0 and N a positive integer, the number of) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 738.6 Tm (positive divisors of N in [X, X\(1 + C N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 256.22 744.02 Tm (-d) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 265.27 738.6 Tm (\)] is bounded independently of N and X > 0.) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 714.2 Tm (Corollary 4. Under Vojta\222s conjecture both Conjectures 1 and 2 of [4] hold. For 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 482.47 714.2 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 489.74 714.2 Tm ( < 1/2,) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 696.8 Tm (the number of integral points on m) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 237.36 702.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 241.7 696.8 Tm ( + n) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 261.88 702.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 266.22 696.8 Tm ( = N with |n| < N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 350.05 702.22 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 355.29 696.8 Tm (, and on mn = N with |n ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 473.52 696.8 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 480.14 696.8 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 483.15 696.8 Tm (\326) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 489.76 696.8 Tm (N| <) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 679.4 Tm (N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 78.04 684.82 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 83.27 679.4 Tm (, is bounded in terms of ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 199.42 679.4 Tm (h) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 206.69 679.4 Tm ( alone.) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 194.4 647 Tm (2. A consequence of Vojta\222s conjecture) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 624 Tm (For a reduced rational number x = A/B, with B > 0, put h\(x\) = log max\(|A|,B\). For k ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 479.1 624 Tm (\263) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 485.71 624 Tm ( 1 and 0) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 606.6 Tm (< ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 79.81 606.6 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 85.1 606.6 Tm ( < 1 consider the following hypothesis A) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 281.67 603.47 Tm (k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 286.01 606.6 Tm (\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 290.02 606.6 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 295.31 606.6 Tm (\). There exist a proper algebraic subset Z of) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 589.2 Tm (\(P) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 80.71 594.62 Tm (1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 85.05 589.2 Tm (\)) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 89.06 594.62 Tm (k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 93.4 589.2 Tm ( and a constant c such that every rational tuple outside Z, with reduced coordinates x) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 501.02 586.07 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 503.43 589.2 Tm ( =) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 571.8 Tm (A) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 78.7 568.67 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 81.11 571.8 Tm (/B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 92.5 568.67 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 94.91 571.8 Tm ( different from 0, 1 and infinity, satisfies) Tj ET
+BT /F1 12 Tf 1 0 0 1 167.34 545.4 Tm (\(1 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 180.33 545.4 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 186.92 545.4 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 189.92 545.4 Tm (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 195.19 545.4 Tm (\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 202.18 545.4 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 210.74 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 213.14 545.4 Tm ( h\(x) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 232.14 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 234.54 545.4 Tm (\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 241.54 545.4 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 248.12 545.4 Tm ( log rad\() Tj ET
+BT /F4 12 Tf 1 0 0 1 288.78 545.4 Tm (\325) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 298.66 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 301.06 545.4 Tm ( A) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 312.72 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 315.12 545.4 Tm ( B) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 326.13 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 328.53 545.4 Tm ( \(A) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 344.19 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 346.59 545.4 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 349.59 545.4 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 356.18 545.4 Tm ( B) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 367.18 542.28 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 369.58 545.4 Tm (\)\) + c.     \(1\)) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 525.4 Tm (When k = 1 the exceptional set is finite and can be absorbed into c. Thus the family A) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 484.09 522.27 Tm (1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 488.42 525.4 Tm (\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 492.44 525.4 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 497.73 525.4 Tm (\) for) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 508 Tm (all ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 85.06 508 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 90.35 508 Tm ( is precisely classical abc, applied to A + \(B ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 304.98 508 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 311.59 508 Tm ( A\) = B, with the exponent 1/\(1 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 465.99 508 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 472.6 508 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 475.62 508 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 480.91 508 Tm (\).) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 483.6 Tm (To deduce \(1\) from Vojta, take X = \(P) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 255.16 489.02 Tm (1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 259.5 483.6 Tm (\)) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 263.51 489.02 Tm (k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 267.85 483.6 Tm ( and let D be the sum of all coordinate divisors x) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 502.46 480.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 504.87 483.6 Tm ( =) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 466.2 Tm (0, 1, ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 94.1 466.2 Tm (\245) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 102.69 466.2 Tm (. This divisor has simple normal crossings. In each factor the canonical divisor has) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 448.8 Tm (degree ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 105.13 448.8 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 111.74 448.8 Tm (2 and the three boundary points have degree 3, so K) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 362.39 445.67 Tm (X) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 368.66 448.8 Tm ( + D represents the ample line) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 431.4 Tm (bundle O\(1,\205,1\). Its height is the sum of the coordinate heights up to a bounded term.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 414 Tm (Choose this same bundle for the error term. A finite prime meets the boundary exactly when it) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 396.6 Tm (divides some A) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 144.98 393.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 147.39 396.6 Tm ( B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 158.44 393.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 160.85 396.6 Tm ( \(A) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 176.57 393.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 178.99 396.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 182 396.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 188.61 396.6 Tm ( B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 199.66 393.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 202.08 396.6 Tm (\). The truncated counting function charges that prime once even if) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 379.2 Tm (several coordinates meet the boundary. Omitting the archimedean place gives the right side of) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 361.8 Tm (\(1\). The rational-point discriminant term is zero. These choices in [5, Conjecture 2.3] give \(1\).) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 344.4 Tm (Theorem 3.1 of [5] deduces this formulation from the bounded-degree conjecture.) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 320 Tm (Lemma 5. For each proper algebraic subset Z of \(P) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 319.01 325.42 Tm (1) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 323.35 320 Tm (\)) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 327.36 325.42 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 331.22 320 Tm ( there is an integer b\(Z\) such that E) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 503.25 325.42 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 302.6 Tm (contains a point outside Z whenever E is a finite set of rational numbers with more than b\(Z\)) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 285.2 Tm (elements.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 260.8 Tm (Proof. Choose a nonzero polynomial F vanishing on Z in the affine chart, and take b\(Z\) to be) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 243.4 Tm (its largest degree in a single variable. If F vanishes on E) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 339.74 248.82 Tm (k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 344.08 243.4 Tm (, fix the first k ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 415.7 243.4 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 422.32 243.4 Tm ( 1 variables in E.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 226 Tm (The polynomial in the last variable then has more roots than its degree. Its coefficients vanish) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 208.6 Tm (throughout E) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 133.26 214.02 Tm (k) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 137.6 214.02 Tm (-) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 142.36 214.02 Tm (1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 146.7 208.6 Tm (. Induction gives F = 0, a contradiction.) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (2) Tj ET
+
+endstream 
+endobj
+10 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 9 0 R>>
+endobj
+11 0 obj
+<</Length 9827>>stream
+BT /F1 8 Tf 1 0 0 1 203.06 797 Tm (WEIGHTED REPRESENTATIONS AND SHORT ARCS) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 175.63 748 Tm (3. A norm equation with one small coordinate) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 725 Tm (Proposition 6. Fix a nonzero integer a, C > 0, 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 315.55 725 Tm (s) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 322.82 725 Tm ( < 1 and 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 387.29 725 Tm (r) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 393.9 725 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 396.92 725 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 403.53 725 Tm ( 1. Assume A) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 465.78 721.87 Tm (k) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 469.63 725 Tm (\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 473.65 725 Tm (e) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 478.94 725 Tm (\) with) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 707.6 Tm (k\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 79.36 707.6 Tm (s) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 86.63 707.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 89.64 707.6 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 96.26 707.6 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 105.29 707.6 Tm (e) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 110.58 707.6 Tm (\) > ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 128.76 707.6 Tm (r) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 135.37 707.6 Tm (. For Q ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 174.2 707.6 Tm (\263) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 180.81 707.6 Tm ( 1 an integer with rad Q ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 300.31 707.6 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 306.93 707.6 Tm ( Q) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 318.64 713.02 Tm (r) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 323.4 707.6 Tm (, the number of integral solutions of) Tj ET
+BT /F1 12 Tf 1 0 0 1 207.6 681.2 Tm (U) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 216.26 686.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 220.58 681.2 Tm ( + aV) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 247.34 686.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 251.66 681.2 Tm ( = Q) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 273.1 686.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 277.42 681.2 Tm (,     |V| ) Tj ET
+BT /F4 12 Tf 1 0 0 1 311.88 681.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 318.47 681.2 Tm ( C Q) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 341.14 686.6 Tm (1) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 345.46 686.6 Tm (-s) Tj ET
+BT /F1 12 Tf 1 0 0 1 355.41 681.2 Tm (,     \(2\)) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 661.2 Tm (is bounded in terms of the fixed parameters. For k = 1 under classical abc, all these solutions) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 643.8 Tm (have UV = 0 once Q is sufficiently large.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 619.4 Tm (Proof. There are at most four solutions on the coordinate axes. For any remaining solution let) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 602 Tm (g = gcd\(|U|,|V|\). Since g) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 186.16 607.42 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 190.5 602 Tm ( divides Q) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 240.04 607.42 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 244.38 602 Tm (, we may set \(U,V,Q\) = g\(u,v,w\) with w dividing Q and) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 584.6 Tm (gcd\(u,v\) = 1. The equation u) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 207.65 590.02 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 211.99 584.6 Tm ( + av) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 236.18 590.02 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 240.52 584.6 Tm ( = w) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 262.04 590.02 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 266.38 584.6 Tm ( gives gcd\(v,w\) = 1. Put) Tj ET
+BT /F1 12 Tf 1 0 0 1 205.93 558.2 Tm (x = av) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 236.03 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 240.35 558.2 Tm (/w) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 252.35 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 256.67 558.2 Tm ( = aV) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 283.43 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 287.75 558.2 Tm (/Q) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 299.75 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 304.07 558.2 Tm (,     1 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 331.07 558.2 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 337.66 558.2 Tm ( x = u) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 365.43 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 369.75 558.2 Tm (/w) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 381.75 563.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 386.07 558.2 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 538.2 Tm (For fixed Q the number x determines V) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 260.43 543.62 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 264.76 538.2 Tm (, then U) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 303.25 543.62 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 307.59 538.2 Tm (, so at most four pairs give the same x. The) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 520.8 Tm (common divisor removed from av) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 234.66 526.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 239 520.8 Tm ( and w) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 271.13 526.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 275.46 520.8 Tm ( divides |a|. Furthermore |v|/w ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 421.66 520.8 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 428.27 520.8 Tm ( C Q) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 451.03 526.22 Tm (-s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 461.03 520.8 Tm ( and |u|/w ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 510.36 520.8 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 503.4 Tm (\(1 + |a| C) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 114.08 508.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 118.42 503.4 Tm (\)) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 122.43 508.82 Tm (1/2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 133.52 503.4 Tm (. Consequently) Tj ET
+BT /F1 12 Tf 1 0 0 1 187.68 477 Tm (h\(x\) = 2 log w + O) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 277.87 473.88 Tm (a,C) Tj ET
+BT /F1 12 Tf 1 0 0 1 289.63 477 Tm (\(1\),     |uv| <<) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 354.96 473.88 Tm (a,C) Tj ET
+BT /F1 12 Tf 1 0 0 1 366.72 477 Tm ( w) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 378.38 482.4 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 382.7 477 Tm ( Q) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 394.37 482.4 Tm (-s) Tj ET
+BT /F1 12 Tf 1 0 0 1 404.32 477 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 457 Tm (If there are more than b\(Z\) different x, take a tuple outside Z by Lemma 5. Its radical has all) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 439.6 Tm (prime factors in aQ ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 166.38 439.6 Tm (\325) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 176.29 436.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 178.7 439.6 Tm ( u) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 187.74 436.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 190.15 439.6 Tm ( v) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 199.19 436.47 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 201.6 439.6 Tm (. Inequality \(1\) therefore gives) Tj ET
+BT /F1 12 Tf 1 0 0 1 173.9 413.2 Tm (2\(1 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 192.89 413.2 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 199.48 413.2 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 202.48 413.2 Tm (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 207.75 413.2 Tm (\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 214.74 413.2 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 223.3 410.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 225.7 413.2 Tm ( log w) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 255.7 410.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 258.1 413.2 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 261.1 413.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 267.69 413.2 Tm ( log rad Q + ) Tj ET
+BT /F4 12 Tf 1 0 0 1 328.78 413.2 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 337.34 410.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 339.74 413.2 Tm ( log |u) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 369.48 410.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 371.88 413.2 Tm ( v) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 380.88 410.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 383.28 413.2 Tm (| + O\(1\)) Tj ET
+BT /F4 12 Tf 1 0 0 1 190.36 391.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 196.94 391.2 Tm ( log rad Q + 2 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 267.04 391.2 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 275.59 388.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 277.99 391.2 Tm ( log w) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 307.99 388.08 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 310.4 391.2 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 313.4 391.2 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 319.98 391.2 Tm ( k) Tj ET
+BT /F4 12 Tf 1 0 0 1 328.98 391.2 Tm (s) Tj ET
+BT /F1 12 Tf 1 0 0 1 336.22 391.2 Tm ( log Q + O\(1\).) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 371.2 Tm (Using w) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 110.5 368.07 Tm (i) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 112.91 371.2 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 115.92 371.2 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 122.54 371.2 Tm ( Q, we find) Tj ET
+BT /F1 12 Tf 1 0 0 1 197.29 344.8 Tm (k\() Tj ET
+BT /F4 12 Tf 1 0 0 1 207.29 344.8 Tm (s) Tj ET
+BT /F1 12 Tf 1 0 0 1 214.53 344.8 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 217.53 344.8 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 224.11 344.8 Tm ( 2) Tj ET
+BT /F4 12 Tf 1 0 0 1 233.11 344.8 Tm (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 238.38 344.8 Tm (\) log Q ) Tj ET
+BT /F4 12 Tf 1 0 0 1 275.38 344.8 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 281.97 344.8 Tm ( log rad Q + O\(1\).     \(3\)) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 324.8 Tm (By hypothesis this bounds Q. For each of the finitely many bounded Q, \(2\) bounds V and then) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 307.4 Tm (U. For larger Q, there are at most 4b\(Z\) nonaxis pairs. For k = 1 the finite exceptional set is) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 290 Tm (absorbed into the constant, so a single nonaxis pair already gives \(3\).) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 157.22 257.6 Tm (4. Translated intervals and weighted representations) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 234.6 Tm (Let B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 97.11 231.47 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 100.96 234.6 Tm (\(N,) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 116.69 234.6 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 121.98 234.6 Tm (;H\) count integral representations with |m ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 325.87 234.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 332.48 234.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 335.49 234.6 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 340.78 234.6 Tm (| ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 346.21 234.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 352.82 234.6 Tm ( H. Point counts over a short) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 217.2 Tm (interval in the first coordinate transfer to the norm equation \(2\), even at tangency.) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (3) Tj ET
+
+endstream 
+endobj
+12 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 11 0 R>>
+endobj
+13 0 obj
+<</Length 11559>>stream
+BT /F1 8 Tf 1 0 0 1 203.06 797 Tm (WEIGHTED REPRESENTATIONS AND SHORT ARCS) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 756 Tm (Lemma 7. Put Q = |N| > 0 and R = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 243.62 756 Tm (\326) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 250.23 756 Tm (Q. For two nonnegative real points \(m,n\), \(m) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 467.78 752.87 Tm (0) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 472.12 756 Tm (,n) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 481.16 752.87 Tm (0) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 485.5 756 Tm (\) of am) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 519.63 761.42 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 738.6 Tm (+ n) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 87.17 744.02 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 91.51 738.6 Tm ( = N with |m ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 155.52 738.6 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 162.13 738.6 Tm ( m) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 173.85 735.47 Tm (0) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 178.18 738.6 Tm (| ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 184.51 738.6 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 191.13 738.6 Tm ( 2H, where 1 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 256.39 738.6 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 263 738.6 Tm ( H ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 277.73 738.6 Tm (\243) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 284.35 738.6 Tm ( R, we have |m n) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 363.96 735.47 Tm (0) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 368.3 738.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 371.31 738.6 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 377.93 738.6 Tm ( n m) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 398.68 735.47 Tm (0) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 403.01 738.6 Tm (| <<) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 425.61 735.47 Tm (a) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 429.95 738.6 Tm ( Q\(H/R\)) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 469.1 744.02 Tm (1/2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 480.18 738.6 Tm (. For a) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 721.2 Tm (fixed integral base point the map) Tj ET
+BT /F1 12 Tf 1 0 0 1 187.22 694.8 Tm (\(m,n\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 216.55 694.8 Tm (\256) Tj ET
+BT /F1 12 Tf 1 0 0 1 228.39 694.8 Tm ( \(U,V\) = \(nn) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 288.48 691.68 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 292.8 694.8 Tm ( + a m m) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 335.56 691.68 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 339.88 694.8 Tm (, m n) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 364.22 691.68 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 368.54 694.8 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 371.54 694.8 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 378.13 694.8 Tm ( n m) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 399.46 691.68 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 403.78 694.8 Tm (\)) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 674.8 Tm (takes integral representations injectively into U) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 299.94 680.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 304.28 674.8 Tm ( + aV) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 331.82 680.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 336.16 674.8 Tm ( = Q) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 359.02 680.22 Tm (2) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 363.36 674.8 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 650.4 Tm (Proof. The determinant of the map is ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 250.73 650.4 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 257.34 650.4 Tm (N. Multiplication gives U) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 381.19 655.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 385.53 650.4 Tm ( + aV) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 412.4 655.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 416.74 650.4 Tm ( = \(n) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 439.6 655.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 443.94 650.4 Tm ( + am) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 471.48 655.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 475.82 650.4 Tm (\)\(n) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 489.87 647.27 Tm (0) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 494.21 655.82 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 498.55 650.4 Tm ( +) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 633 Tm (am) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 84.73 629.87 Tm (0) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 89.06 638.42 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 93.4 633 Tm (\). For a > 0 we have N > 0. Write m = R cos s/) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 317.6 633 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 324.22 633 Tm (a, n = R sin s with 0 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 423.74 633 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 430.36 633 Tm ( s ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 441.07 633 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 447.68 633 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 450.7 633 Tm (p) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 457.31 633 Tm (/2, and let t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 615.6 Tm (denote the parameter of the base point. With d = |s ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 316.15 615.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 322.76 615.6 Tm ( t|, the difference of cosines gives) Tj ET
+BT /F1 12 Tf 1 0 0 1 205.93 589.2 Tm (2 sin) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 228.94 594.6 Tm (2) Tj ET
+BT /F1 12 Tf 1 0 0 1 233.26 589.2 Tm (\(d/2\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 259.59 589.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 266.17 589.2 Tm ( |cos s ) Tj ET
+BT /F4 12 Tf 1 0 0 1 298.24 589.2 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 304.83 589.2 Tm ( cos t| ) Tj ET
+BT /F4 12 Tf 1 0 0 1 335.56 589.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 342.15 589.2 Tm ( 2) Tj ET
+BT /F4 12 Tf 1 0 0 1 351.15 589.2 Tm (\326) Tj ET
+BT /F1 12 Tf 1 0 0 1 357.73 589.2 Tm (a H/R.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 569.2 Tm (Thus d <<) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 119.74 566.07 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 123.59 569.2 Tm ( \(H/R\)) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 154.72 574.62 Tm (1/2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 165.81 569.2 Tm (. As |V| = Q |sin\(s ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 254.47 569.2 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 261.09 569.2 Tm ( t\)|/) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 277.22 569.2 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 283.84 569.2 Tm (a, this proves the assertion.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 544.8 Tm (Suppose a = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 132.02 544.8 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 138.64 544.8 Tm (D < 0. For N > 0 put ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 240.93 544.8 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 247.54 544.8 Tm (D m = R sinh s and n = R cosh s. For N < 0 interchange) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 527.4 Tm (sinh and cosh. Both parameters are nonnegative. The difference of hyperbolic sines at two) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 510 Tm (such parameters at distance d apart is at least sinh d, and that of hyperbolic cosines is at least) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 492.6 Tm (cosh d ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 104.14 492.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 110.75 492.6 Tm ( 1. It follows that d ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 205.48 492.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 212.09 492.6 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 221.13 492.6 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 227.75 492.6 Tm (D H/R when N > 0, and d) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 351.68 498.02 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 356.02 492.6 Tm (/2 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 368.41 492.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 375.02 492.6 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 384.06 492.6 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 390.67 492.6 Tm (D H/R when N < 0. Since) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 475.2 Tm (H/R ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 93.1 475.2 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 99.72 475.2 Tm ( 1, in either case both d and sinh d are bounded by a constant times \(H/R\)) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 453.47 480.62 Tm (1/2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 464.56 475.2 Tm (. Now |V| =) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 457.8 Tm (Q sinh d/) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 114.19 457.8 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 120.8 457.8 Tm (D.) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 433.4 Tm (Lemma 8. Let ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 138.95 433.4 Tm (-) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 145.57 433.4 Tm (a be nonsquare and N ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 255.02 433.4 Tm (\271) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 261.63 433.4 Tm ( 0. For all H ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 325.23 433.4 Tm (\263) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 331.85 433.4 Tm ( 1 and all ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 380.72 433.4 Tm (t) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 386.01 433.4 Tm ( one has B) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 436.55 430.27 Tm (a) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 440.89 433.4 Tm (\(N,) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 455.95 433.4 Tm (t) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 461.24 433.4 Tm (;H\) <<) Tj ET
+BT /F2 8.68 Tf 1 0 0 1 497.24 430.27 Tm (a) Tj ET
+BT /F2 12.05 Tf 1 0 0 1 70 416 Tm (d\(|N|\) log\(2 + H\), where d\(Q\) is the number of positive divisors of Q.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 391.6 Tm (Proof. Reflection reduces the count to at most four sets of nonnegative points with m in an) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 374.2 Tm (interval of length 2H. In the quadratic field K = Q\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 314.74 374.2 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 321.35 374.2 Tm (\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 325.36 374.2 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 331.98 374.2 Tm (a\)\), the integer ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 405.59 374.2 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 413.2 374.2 Tm ( = n + m) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 454.24 374.2 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 460.85 374.2 Tm (\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 464.87 374.2 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 471.48 374.2 Tm (a\)) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 356.8 Tm (generates an ideal of norm Q = |N|. There are at most d\(Q\) integral ideals of this norm. A split) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 339.4 Tm (prime dividing Q to exponent e allows e + 1 distributions of that exponent, an inert prime) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 322 Tm (allows at most one, and a ramified prime allows one. Unique factorization of ideals gives the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 304.6 Tm (assertion on multiplication [3, Ch. I].) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 280.2 Tm (Generators of the same ideal differ by a unit. For a > 0 the imaginary quadratic unit group is) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 262.8 Tm (finite. For a = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 139.38 262.8 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 146 262.8 Tm (D < 0 we have n + ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 238.23 262.8 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 244.85 262.8 Tm (D m = R exp\(s\) in both parametrizations. The inequalities) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 245.4 Tm (sinh d ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 102.14 245.4 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 108.75 245.4 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 117.79 245.4 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 124.41 245.4 Tm (D H/R or cosh d ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 206.41 245.4 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 213.02 245.4 Tm ( 1 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 225.07 245.4 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 231.69 245.4 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 240.72 245.4 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 247.34 245.4 Tm (D H/R from Lemma 7 hold for all H; their derivation) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 228 Tm (precedes the use of H/R ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 188.13 228 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 194.74 228 Tm ( 1. Thus the range of s has length O) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 366.09 224.87 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 369.94 228 Tm (\(log\(2 + H\)\), as R ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 459.07 228 Tm (\263) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 465.68 228 Tm ( 1. For a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 210.6 Tm (fixed ideal these parameters differ by logarithms of positive norm-one units. The quadratic) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 193.2 Tm (unit theorem [3, Ch. I] gives a fixed positive lower bound for any nonzero distance. This) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 175.8 Tm (proves the count.) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (4) Tj ET
+
+endstream 
+endobj
+14 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 13 0 R>>
+endobj
+15 0 obj
+<</Length 11695>>stream
+BT /F1 8 Tf 1 0 0 1 203.06 797 Tm (WEIGHTED REPRESENTATIONS AND SHORT ARCS) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 245.26 748 Tm (Proof of Theorem 1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 725 Tm (For N = 0 the nonsquare assumption leaves only the origin, which contributes at most one.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 707.6 Tm (Fix Q = |N| ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 127.14 707.6 Tm (\263) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 133.76 707.6 Tm ( 1, take 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 190.75 707.6 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 195.71 707.6 Tm ( < 1/2 and set ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 263.75 707.6 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 271.02 707.6 Tm ( = 1/4 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 302.25 707.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 308.87 707.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 311.88 707.6 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 316.83 707.6 Tm (/2. Consider first 1 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 410.22 707.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 416.84 707.6 Tm ( H ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 431.56 707.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 438.18 707.6 Tm ( Q) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 449.89 713.02 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 453.45 707.6 Tm (. After) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 690.2 Tm (reflection choose one integral base point in each nonempty quadrant piece. Lemma 7 sends its) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 672.8 Tm (points injectively to \(2\), since) Tj ET
+BT /F1 12 Tf 1 0 0 1 250.76 646.4 Tm (Q\(H/) Tj ET
+BT /F4 12 Tf 1 0 0 1 275.42 646.4 Tm (\326) Tj ET
+BT /F1 12 Tf 1 0 0 1 282.01 646.4 Tm (Q\)) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 294.67 651.8 Tm (1/2) Tj ET
+BT /F1 12 Tf 1 0 0 1 305.71 646.4 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 308.71 646.4 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 315.3 646.4 Tm ( Q) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 326.96 651.8 Tm (1) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 331.28 651.8 Tm (-s) Tj ET
+BT /F1 12 Tf 1 0 0 1 341.24 646.4 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 626.4 Tm (For the first assertion choose ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 212.24 626.4 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 217.19 626.4 Tm ( = 1/16. Then ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 285.24 626.4 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 292.5 626.4 Tm ( = 7/32 and 5\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 360.21 626.4 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 367.48 626.4 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 370.49 626.4 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 377.11 626.4 Tm ( 2/128\) = 65/64 > 1.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 609 Tm (Proposition 6 with ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 162.06 609 Tm (r) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 168.68 609 Tm ( = 1 gives a uniform bound for B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 327.42 605.87 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 331.28 609 Tm (. For the second assertion choose ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 493.59 609 Tm (k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 500.21 609 Tm ( < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 513.03 609 Tm (r) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 591.6 Tm (< 1/4 and then ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 142.4 591.6 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 147.35 591.6 Tm ( > 0 so small that ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 233.14 591.6 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 240.41 591.6 Tm ( > ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 253.23 591.6 Tm (r) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 259.85 591.6 Tm (. Taking 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 321.87 591.6 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 327.16 591.6 Tm ( < \() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 343.99 591.6 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 351.26 591.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 354.27 591.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 360.89 591.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 363.9 591.6 Tm (r) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 370.51 591.6 Tm (\)/2 permits Proposition 6 with k) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 574.2 Tm (= 1 under classical abc.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 549.8 Tm (For H > Q) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 119.97 555.22 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 123.54 549.8 Tm (, Lemma 8 gives B) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 214.91 546.67 Tm (a) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 218.76 549.8 Tm (\(N,) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 234.49 549.8 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 239.78 549.8 Tm (;H\) <<) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 272.45 546.67 Tm (a,) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 278.47 546.67 Tm (g) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 282.03 546.67 Tm (,) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 284.2 546.67 Tm (q) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 288.72 549.8 Tm ( H) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 300.44 555.22 Tm (q) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 304.96 549.8 Tm ( for every ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 354.81 549.8 Tm (q) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 361.09 549.8 Tm ( > 0. Indeed d\(Q\) <<) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 461.11 546.67 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 463.52 549.8 Tm ( Q) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 475.24 555.22 Tm (t) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 477.65 549.8 Tm (. This) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 532.4 Tm (follows since e + 1 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 164.15 532.4 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 170.76 532.4 Tm ( 2) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 179.8 537.82 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 183.65 532.4 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 186.66 532.4 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 193.28 532.4 Tm ( p) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 202.32 537.82 Tm (te) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 208.58 532.4 Tm ( for large primes p, while the supremum of \(e + 1\)p) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 456.33 537.82 Tm (-) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 461.09 537.82 Tm (te) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 467.36 532.4 Tm ( is finite for) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 515 Tm (each of the remaining primes. Choose t = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 271.91 515 Tm (gq) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 283.14 515 Tm (/2, use Q < H) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 347.84 520.42 Tm (1/) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 354.59 520.42 Tm (g) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 358.15 515 Tm (, and absorb the logarithm into) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 497.6 Tm (H) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 78.7 503.02 Tm (q) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 83.22 503.02 Tm (/2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 89.97 497.6 Tm (. Combining the two ranges with ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 250.97 497.6 Tm (q) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 257.25 497.6 Tm ( = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 270.07 497.6 Tm (l) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 276.68 497.6 Tm (/2 yields) Tj ET
+BT /F1 12 Tf 1 0 0 1 173.49 471.2 Tm (S) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 180.16 468.08 Tm (a,) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 186.16 468.08 Tm (l) Tj ET
+BT /F1 12 Tf 1 0 0 1 190.9 471.2 Tm (\(N,) Tj ET
+BT /F4 12 Tf 1 0 0 1 206.56 471.2 Tm (t) Tj ET
+BT /F1 12 Tf 1 0 0 1 211.83 471.2 Tm (\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 218.83 471.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 225.41 471.2 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 228.41 471.2 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 236.97 468.08 Tm (j) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 239.37 468.08 Tm (\263) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 244.11 468.08 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 248.43 471.2 Tm ( 2) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 257.43 476.6 Tm (-) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 262.18 476.6 Tm (j) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 264.58 476.6 Tm (l) Tj ET
+BT /F1 12 Tf 1 0 0 1 269.32 471.2 Tm ( B) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 280.33 468.08 Tm (a) Tj ET
+BT /F1 12 Tf 1 0 0 1 284.16 471.2 Tm (\(N,) Tj ET
+BT /F4 12 Tf 1 0 0 1 299.82 471.2 Tm (t) Tj ET
+BT /F1 12 Tf 1 0 0 1 305.09 471.2 Tm (;2) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 314.43 476.6 Tm (j+1) Tj ET
+BT /F1 12 Tf 1 0 0 1 326.02 471.2 Tm (\) << ) Tj ET
+BT /F4 12 Tf 1 0 0 1 349.55 471.2 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 358.11 468.08 Tm (j) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 360.51 468.08 Tm (\263) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 365.26 468.08 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 369.58 471.2 Tm ( 2) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 378.58 476.6 Tm (-) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 383.32 476.6 Tm (j) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 385.72 476.6 Tm (l) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 390.46 476.6 Tm (/2) Tj ET
+BT /F1 12 Tf 1 0 0 1 397.19 471.2 Tm ( < ) Tj ET
+BT /F4 12 Tf 1 0 0 1 409.95 471.2 Tm (\245) Tj ET
+BT /F1 12 Tf 1 0 0 1 418.51 471.2 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 451.2 Tm (Every estimate is independent of the interval location. The radical in \(3\) explains the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 433.8 Tm (hypothesis for unrestricted N. Applying ordinary abc separately to five coordinates charges) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 416.4 Tm (log rad Q five times. The product inequality charges it once. For squarefree Q the difference) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 399 Tm (is between 5 log Q and log Q, and the latter is the quantity exceeded by \(65/64\) log Q.) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 209.31 366.6 Tm (5. Arcs on circles and hyperbolas) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 343.6 Tm (Proof of Theorem 2 for circles. Put ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 242.01 343.6 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 247.97 343.6 Tm ( = 1/2 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 279.2 343.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 285.82 343.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 288.83 343.6 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 296.09 343.6 Tm (. If there is a lattice point on the arc, fix one) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 326.2 Tm (and denote it by z) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 155.68 323.07 Tm (0) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 160.01 326.2 Tm ( in Gaussian integer notation. For another lattice point z, write z times the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 308.8 Tm (complex conjugate of z) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 182.78 305.67 Tm (0) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 187.11 308.8 Tm ( as U + iV. This map is injective and U) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 375.65 314.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 379.99 308.8 Tm ( + V) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 401.51 314.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 405.85 308.8 Tm ( = N) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 427.37 314.22 Tm (2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 431.7 308.8 Tm (. As the chord is) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 291.4 Tm (no longer than the arc, we have) Tj ET
+BT /F1 12 Tf 1 0 0 1 234.87 265 Tm (|V| ) Tj ET
+BT /F4 12 Tf 1 0 0 1 251.34 265 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 257.92 265 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 260.92 265 Tm (\326) Tj ET
+BT /F1 12 Tf 1 0 0 1 267.51 265 Tm (N |z ) Tj ET
+BT /F4 12 Tf 1 0 0 1 289.9 265 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 296.49 265 Tm ( z) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 304.82 261.88 Tm (0) Tj ET
+BT /F1 12 Tf 1 0 0 1 309.14 265 Tm (| ) Tj ET
+BT /F4 12 Tf 1 0 0 1 314.54 265 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 321.13 265 Tm ( C N) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 343.8 270.4 Tm (1) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 348.12 270.4 Tm (-d) Tj ET
+BT /F1 12 Tf 1 0 0 1 357.13 265 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 245 Tm (Choose k > 1/) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 137.38 245 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 143.34 245 Tm ( and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 166.76 245 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 172.05 245 Tm ( > 0 with k\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 228.39 245 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 234.34 245 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 237.35 245 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 243.97 245 Tm ( 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 253 245 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 258.29 245 Tm (\) > 1. Proposition 6 with a = 1, Q = N, ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 445.71 245 Tm (s) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 452.97 245 Tm ( = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 465.79 245 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 471.75 245 Tm ( and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 495.17 245 Tm (r) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 501.79 245 Tm ( = 1) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 227.6 Tm (bounds the size of the image. The estimate is independent of the base point.) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (5) Tj ET
+
+endstream 
+endobj
+16 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 15 0 R>>
+endobj
+17 0 obj
+<</Length 9776>>stream
+BT /F1 8 Tf 1 0 0 1 203.06 797 Tm (WEIGHTED REPRESENTATIONS AND SHORT ARCS) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 756 Tm (Proof of Theorem 3. It suffices to treat 0 < ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 277.92 756 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 283.88 756 Tm ( < 1 by monotonicity. Let d) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 416.2 752.87 Tm (0) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 420.53 756 Tm ( be the smallest) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 738.6 Tm (divisor in the given interval, if it contains any divisors. For every other divisor there write x =) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 721.2 Tm (d/d) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 85.4 718.07 Tm (0) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 89.74 721.2 Tm ( = A/B in lowest terms. The x are distinct, A and B divide N, h\(x\) = log A ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 449.41 721.2 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 456.02 721.2 Tm ( log N and) Tj ET
+BT /F1 12 Tf 1 0 0 1 218.94 694.8 Tm (1 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 227.94 694.8 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 234.52 694.8 Tm ( A ) Tj ET
+BT /F4 12 Tf 1 0 0 1 249.19 694.8 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 255.78 694.8 Tm ( B = B\(x ) Tj ET
+BT /F4 12 Tf 1 0 0 1 300.55 694.8 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 307.14 694.8 Tm ( 1\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 323.13 694.8 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 329.72 694.8 Tm ( C A N) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 364.05 700.2 Tm (-d) Tj ET
+BT /F1 12 Tf 1 0 0 1 373.06 694.8 Tm (.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 674.8 Tm (Choose k and ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 138.61 674.8 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 143.9 674.8 Tm ( with k\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 181.39 674.8 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 187.34 674.8 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 190.36 674.8 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 196.97 674.8 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 199.98 674.8 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 205.27 674.8 Tm (\) > 1. If there are more than b\(Z\) ratios, take a tuple outside Z by) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 657.4 Tm (Lemma 5. The prime factors of the combined numerators and denominators contribute at) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 640 Tm (most log rad N. By \(1\) we obtain) Tj ET
+BT /F1 12 Tf 1 0 0 1 169.67 613.6 Tm (\(1 ) Tj ET
+BT /F4 12 Tf 1 0 0 1 182.67 613.6 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 189.26 613.6 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 192.26 613.6 Tm (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 197.52 613.6 Tm (\) ) Tj ET
+BT /F4 12 Tf 1 0 0 1 204.52 613.6 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 213.08 610.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 215.48 613.6 Tm ( log A) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 245.48 610.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 247.88 613.6 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 250.88 613.6 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 257.47 613.6 Tm ( log rad N + ) Tj ET
+BT /F4 12 Tf 1 0 0 1 318.56 613.6 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 327.12 610.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 329.52 613.6 Tm ( log\(A) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 360.51 610.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 362.91 613.6 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 365.91 613.6 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 372.5 613.6 Tm ( B) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 383.51 610.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 385.91 613.6 Tm (\) + O\(1\)) Tj ET
+BT /F4 12 Tf 1 0 0 1 195.51 591.6 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 202.1 591.6 Tm ( log rad N + ) Tj ET
+BT /F4 12 Tf 1 0 0 1 263.19 591.6 Tm (\345) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 271.75 588.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 274.15 591.6 Tm ( log A) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 304.15 588.48 Tm (i) Tj ET
+BT /F1 12 Tf 1 0 0 1 306.55 591.6 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 309.55 591.6 Tm (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 316.14 591.6 Tm ( k) Tj ET
+BT /F4 12 Tf 1 0 0 1 325.14 591.6 Tm (d) Tj ET
+BT /F1 12 Tf 1 0 0 1 331.07 591.6 Tm ( log N + O\(1\).) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 571.6 Tm (Consequently k\() Tj ET
+BT /F4 12.05 Tf 1 0 0 1 149.33 571.6 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 155.28 571.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 158.29 571.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 164.91 571.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 167.92 571.6 Tm (e) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 173.21 571.6 Tm (\) log N ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 210.36 571.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 216.97 571.6 Tm ( log rad N + O\(1\). Since rad N ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 367 571.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 373.61 571.6 Tm ( N, this bounds N. Such N) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 554.2 Tm (contribute at most d\(N\) points. Otherwise there are at most 1 + b\(Z\) divisors, independently) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 536.8 Tm (of X.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 512.4 Tm (Proof of Theorem 2 for hyperbolas. Reflect to the positive branch xy = N and cut at the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 495 Tm (diagonal if necessary. On either piece the larger coordinate, say x, satisfies x ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 442.12 495 Tm (\263) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 448.73 495 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 451.74 495 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 458.36 495 Tm (N. Its range) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 477.6 Tm (has diameter at most C N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 192.16 483.02 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 197.39 477.6 Tm (. If X is its infimum, then) Tj ET
+BT /F1 12 Tf 1 0 0 1 203.34 451.2 Tm (X ) Tj ET
+BT /F4 12 Tf 1 0 0 1 215 451.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 221.59 451.2 Tm ( x ) Tj ET
+BT /F4 12 Tf 1 0 0 1 233.59 451.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 240.18 451.2 Tm ( X + C N) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 284.28 456.6 Tm (h) Tj ET
+BT /F1 12 Tf 1 0 0 1 289.49 451.2 Tm ( ) Tj ET
+BT /F4 12 Tf 1 0 0 1 292.49 451.2 Tm (\243) Tj ET
+BT /F1 12 Tf 1 0 0 1 299.08 451.2 Tm ( X\(1 + C N) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 353.17 456.6 Tm (-) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 357.92 456.6 Tm (\(1/2) Tj ET
+BT /F4 8.64 Tf 1 0 0 1 371.83 456.6 Tm (-h) Tj ET
+BT /F1 8.64 Tf 1 0 0 1 381.79 456.6 Tm (\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 384.67 451.2 Tm (\).) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 431.2 Tm (An integer point is determined by the positive divisor x of N. Theorem 3 applied on each of at) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 413.8 Tm (most two pieces proves the assertion.) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 389.4 Tm (Proof of Corollary 4. On the circle, |n| < N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 274.72 394.82 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 279.95 389.4 Tm ( restricts the points to two arcs centered on the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 372 Tm (horizontal axis, each of length at most 2) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 262.78 372 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 269.39 372 Tm (N arcsin\(N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 322.59 377.42 Tm (h-) Tj ET
+BT /F1 8.68 Tf 1 0 0 1 332.59 377.42 Tm (1/2) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 343.67 372 Tm (\) ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 350.7 372 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 357.32 372 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 360.33 372 Tm (p) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 366.94 372 Tm ( N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 378.66 377.42 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 383.89 372 Tm (. Apply Theorem 2. On the) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 354.6 Tm (hyperbola put ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 139.61 354.6 Tm (d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 145.57 354.6 Tm ( = 1/2 ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 176.8 354.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 183.41 354.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 186.43 354.6 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 193.69 354.6 Tm (. For N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 228.17 360.02 Tm (-d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 237.22 354.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 240.23 354.6 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 246.85 354.6 Tm ( 1/2, set X = ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 309.2 354.6 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 315.82 354.6 Tm (N ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 327.53 354.6 Tm (-) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 334.15 354.6 Tm ( N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 345.86 360.02 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 351.09 354.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 354.1 354.6 Tm (\263) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 360.72 354.6 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 363.73 354.6 Tm (\326) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 370.35 354.6 Tm (N/2. The permitted n are) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 337.2 Tm (positive divisors between X and X + 2N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 263.88 342.62 Tm (h) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 269.12 337.2 Tm ( ) Tj ET
+BT /F4 12.05 Tf 1 0 0 1 272.13 337.2 Tm (\243) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 278.74 337.2 Tm ( X\(1 + 4N) Tj ET
+BT /F4 8.68 Tf 1 0 0 1 328.04 342.62 Tm (-d) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 337.09 337.2 Tm (\). Apply Theorem 3 and absorb) Tj ET
+BT /F1 12.05 Tf 1 0 0 1 70 319.8 Tm (bounded N into the constant.) Tj ET
+BT /F3 12.5 Tf 1 0 0 1 268.35 287.4 Tm (References) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 264.4 Tm ([1] J. Cilleruelo and A. Granville, Lattice points on circles, squares in arithmetic progressions and sumsets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 249.9 Tm (of squares, CRM Proc. Lecture Notes 43 \(2007\), 241\226262.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 232.4 Tm ([2] P. Letendre, Divisors of an integer in a short interval, arXiv:2503.12146 \(2025\).) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 214.9 Tm ([3] J. Neukirch, Algebraic Number Theory, Springer, Berlin, 1999.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 197.4 Tm ([4] F. Temur, Discrete fractional integrals, lattice points on short arcs, and diophantine approximation,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 182.9 Tm (Turkish J. Math. 46 \(2022\), 2867\2262889. Numbering follows arXiv:2012.10784.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 165.4 Tm ([5] P. Vojta, A more general abc conjecture, Internat. Math. Res. Notices 1998, no. 21, 1103\2261116.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 70 150.9 Tm (arXiv:math/9806171.) Tj ET
+BT /F1 9 Tf 1 0 0 1 295.25 39 Tm (6) Tj ET
+
+endstream 
+endobj
+18 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 3 0 R/F2 4 0 R/F3 5 0 R/F4 6 0 R>>>>/Contents 17 0 R>>
+endobj
+19 0 obj
+<</Type/EmbeddedFile/Subtype/text#2Fx-tex/Length 19519>>stream
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[a4paper,textwidth=151mm,textheight=228mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{hypothesis}{Arithmetic hypothesis}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\A}{\mathsf A}
+\DeclareMathOperator{\rad}{rad}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\title[Weighted representations and short arcs]{Weighted representations by quadratic forms\\ and lattice points on short arcs}
+\author{Faruk Temur}
+\address{Department of Mathematics, Izmir Institute of Technology, Urla, Izmir, Turkey}
+\date{}
+\subjclass[2020]{Primary 11P21, 11D09. Secondary 11G50, 11N37, 42B20.}
+\keywords{Lattice points on conics, discrete fractional integrals, short intervals, Vojta's conjecture, $abc$ conjecture}
+\begin{document}
+\begin{abstract}
+We study weighted representations of an integer by $am^2+n^2$ and the concentration of lattice points on circles and hyperbolas. A fixed-exponent case of Vojta's generalized $abc$ conjecture on five copies of the projective line gives a uniform bound for the weighted representation sum for every $\lambda>0$. Classical $abc$ over $\Q$ gives the same bound when $\rad(\abs N)\le \abs N^\kappa$ for any fixed $\kappa<1/4$. Under Vojta's conjecture, every arc of length at most $C N^\eta$ on either $x^2+y^2=N$ or $xy=N$ contains $O_{\eta,C}(1)$ lattice points for $0<\eta<1/2$. For the hyperbola we obtain a bound for divisors in multiplicatively short intervals at every location.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+For an integer $a$ such that $-a$ is nonsquare, put
+\begin{equation}\label{weighted}
+ S_{a,\lambda}(N,\tau)=
+ \sum_{\substack{(m,n)\in\Z^2\\ am^2+n^2=N,\ m\ne\tau}}
+       \frac{1}{\abs{m-\tau}^{\lambda}},
+ \qquad N,\tau\in\Z .
+\end{equation}
+This sum arises in the study of discrete fractional integrals along bivariate quadratic polynomials. In \cite[Theorem~3]{temur} we proved its boundedness independently of both $N$ and $\tau$ when $\lambda>1/2$. Even for circles the shift is important. Translation in the polynomial $m^2+2jm+n^2$ produces the circle $m^2+n^2=j^2$ with the weight centered at $m=j$. For $a<0$ there is a further difficulty, since the conic can have infinitely many integral points.
+
+For a nonzero integer $b$ write $\rad(b)=\prod_{p\mid b}p$, the product being over positive primes, and let $\rad(\pm1)=1$. The arithmetic inequality $\A_k(\varepsilon)$ in Section~\ref{sec:arithmetic} involves $k$ rational numbers and one radical.
+
+\begin{theorem}\label{th:weighted}
+Let $-a$ be nonsquare and $\lambda>0$.
+\begin{enumerate}
+\item Under $\A_5(1/128)$ we have $S_{a,\lambda}(N,\tau)\ll_{a,\lambda}1$ for all integers $N,\tau$.
+\item Assume classical $abc$ over $\Q$ and fix $0\le\kappa<1/4$. Then $S_{a,\lambda}(N,\tau)\ll_{a,\lambda,\kappa}1$ for all $\tau$ and all $N\ne0$ satisfying $\rad(\abs N)\le\abs N^\kappa$. The bound also holds for $N=0$.
+\end{enumerate}
+\end{theorem}
+The second assertion includes all nonzero fifth powers by taking $\kappa=1/5$. The first requires just one product inequality with a prescribed error exponent. In particular it follows from Vojta's conjecture. An implication from classical $abc$ alone for arbitrary $N$ remains to be established.
+
+\begin{theorem}\label{th:arcs}
+Assume Vojta's conjecture in the form of \cite[Conjecture~2.3]{vojta}. Let $C>0$, $0<\eta<1/2$, and $N\ge1$ be an integer. On each of the conics $x^2+y^2=N$ and $xy=N$, every connected arc of Euclidean length at most $C N^\eta$ contains $O_{\eta,C}(1)$ lattice points, uniformly in $N$ and in the position of the arc.
+\end{theorem}
+For circles this is the arbitrary-arc statement discussed by Cilleruelo and Granville \cite{cg} and formulated in \cite[Conjecture~3]{temur}. The hyperbolic argument gives a short-divisor-interval estimate also covering intervals far from the diagonal. For related formulations see \cite{letendre}.
+
+\begin{theorem}\label{th:divisors}
+Assume Vojta's conjecture. For $\delta,C>0$ we have
+\[
+ \sup_{\substack{N\in\N\\ X>0}}
+ \#\{d\in\N:d\mid N,\ X\le d\le X(1+C N^{-\delta})\}\ll_{\delta,C}1 .
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:original}
+Under Vojta's conjecture, Conjectures~1 and~2 of \cite{temur} both hold. For $0<\eta<1/2$, each of the sets
+\begin{align*}
+ &\{(m,n)\in\Z^2:m^2+n^2=N,\ \abs n<N^\eta\},\\
+ &\{(m,n)\in\Z^2:mn=N,\ \abs{n-\sqrt N}<N^\eta\}
+\end{align*}
+has cardinality $O_\eta(1)$ uniformly in positive integers $N$.
+\end{corollary}
+Several points on the same conic give rational numbers whose denominators have prime divisors in a common set. Vojta's truncated counting function charges each such prime once. The exceptional set can be handled by using the whole Cartesian product of the available rational numbers.
+
+\section{A consequence of Vojta's conjecture}\label{sec:arithmetic}
+For $x=A/B\in\Q$ in lowest terms, $B>0$, write $h(x)=\log\max(\abs A,B)$. For $k\ge1$ and $0<\varepsilon<1$ consider the following statement.
+\begin{hypothesis}[$\A_k(\varepsilon)$]
+There are a proper algebraic subset $Z\subset(\PP^1)^k$ and a constant $c$ such that, for every rational tuple $(x_1,\ldots,x_k)\notin Z$ whose coordinates $x_i=A_i/B_i$ avoid $0,1,\infty$, we have
+\begin{equation}\label{abc}
+ (1-\varepsilon)\sum_{i=1}^k h(x_i)
+ \le \log\rad\!\left(\prod_{i=1}^k A_i B_i(A_i-B_i)\right)+c .
+\end{equation}
+Here each fraction is in lowest terms with positive denominator.
+\end{hypothesis}
+In dimension one $Z$ is finite. Including its points away from the boundary merely increases $c$. Thus $\A_1(\varepsilon)$ for all $\varepsilon$ is classical $abc$, applied to $A+(B-A)=B$ with height exponent $1/(1-\varepsilon)$.
+
+To obtain \eqref{abc} from Vojta's conjecture let $X=(\PP^1)^k$ and take the boundary divisor $D$ to be the sum of the $3k$ coordinate divisors $x_i=0,1,\infty$. It has simple normal crossings. In each factor the canonical divisor has degree $-2$ and the boundary degree $3$. Thus $K_X+D$ represents the ample line bundle $\mathcal O(1,\ldots,1)$, whose height is $\sum_i h(x_i)+O(1)$. Choose the same bundle for the error term. At a finite prime $p$ the tuple meets $D$ upon reduction precisely when $p$ divides some $A_iB_i(A_i-B_i)$. Its multiplicity in the truncated count is one even when several coordinates meet $D$. Omitting the archimedean place gives exactly the logarithmic radical in \eqref{abc}. The discriminant term for rational points over $\Q$ vanishes. These choices in \cite[Conjecture~2.3]{vojta} give \eqref{abc}. Vojta's Theorem~3.1 there deduces that conjecture from his bounded-degree formulation.
+
+\begin{lemma}\label{lem:grid}
+For each proper algebraic subset $Z\subset(\PP^1)^k$ there is an integer $b(Z)$ such that $E^k$ contains a point outside $Z$ whenever $E\subset\Q$ is finite and $\#E>b(Z)$.
+\end{lemma}
+\begin{proof}
+Choose a nonzero polynomial $F$ vanishing on $Z$ in the standard affine chart. Set $b(Z)=\max_i\deg_{x_i}F$. If $F$ vanishes on $E^k$, fix the first $k-1$ entries in $E$ and view $F$ as a polynomial in its last variable. It has more roots than its degree, so every coefficient vanishes on $E^{k-1}$. Induction gives $F=0$, a contradiction.
+\end{proof}
+
+\section{A norm equation with one small coordinate}
+\begin{proposition}\label{prop:norm}
+Fix a nonzero integer $a$, $C>0$, $0<\sigma<1$ and $0<\rho\le1$. Assume $\A_k(\varepsilon)$ with $k(\sigma-2\varepsilon)>\rho$. Uniformly for $Q\in\N$ satisfying $\rad Q\le Q^\rho$, there are boundedly many integral solutions of
+\begin{equation}\label{small}
+ U^2+aV^2=Q^2,\qquad \abs V\le C Q^{1-\sigma},
+\end{equation}
+with a bound depending only on the fixed parameters. For $k=1$ under classical $abc$, all solutions have $UV=0$ when $Q$ is sufficiently large.
+\end{proposition}
+\begin{proof}
+At most four solutions have $UV=0$. For the others write $g=\gcd(\abs U,\abs V)$. Then $g^2\mid Q^2$, so $(U,V,Q)=g(u,v,w)$ with $w\mid Q$ and $\gcd(u,v)=1$. The equation $u^2+av^2=w^2$ gives $\gcd(v,w)=1$. Put
+\[
+ x=\frac{av^2}{w^2}=\frac{aV^2}{Q^2},\qquad 1-x=\frac{u^2}{w^2}.
+\]
+For fixed $Q$, $x$ determines $V^2$ and $U^2$ and therefore has at most four preimages. The common divisor of $av^2$ and $w^2$ divides $\abs a$. Since $\abs v/w\le C Q^{-\sigma}$ and $\abs u/w\le(1+\abs a C^2)^{1/2}$, we have
+\[
+ h(x)=2\log w+O_{a,C}(1),\qquad \abs{uv}\ll_{a,C}w^2 Q^{-\sigma}.
+\]
+Let $E$ be the resulting set of $x$. If $\#E>b(Z)$, Lemma~\ref{lem:grid} gives a tuple outside $Z$. Its radical has all prime factors in $aQ\prod_i u_iv_i$. Substitution in \eqref{abc} yields
+\begin{align*}
+ 2(1-\varepsilon)\sum_i\log w_i
+ &\le \log\rad Q+\sum_i\log\abs{u_iv_i}+O(1)\\
+ &\le \log\rad Q+2\sum_i\log w_i-k\sigma\log Q+O(1).
+\end{align*}
+As $w_i\le Q$, this implies
+\begin{equation}\label{budget}
+ k(\sigma-2\varepsilon)\log Q\le\log\rad Q+O(1).
+\end{equation}
+The assumed inequality contradicts \eqref{budget} for sufficiently large $Q$. For the finitely many remaining $Q$, condition \eqref{small} bounds $V$, then $U$. In dimension one the exceptional set can be absorbed into the constant, so a single solution with $UV\ne0$ suffices for \eqref{budget}.
+\end{proof}
+
+\section{Translated intervals and weighted representations}
+For $H\ge1$ let $B_a(N,\tau;H)$ count the integral representations $am^2+n^2=N$ with $\abs{m-\tau}\le H$. We begin by estimating an alternating product of two representations in the same quadrant.
+
+\begin{lemma}\label{lem:transfer}
+Write $Q=\abs N>0$ and $R=\sqrt Q$. Let $(m,n)$ and $(m_0,n_0)$ be nonnegative real points of $am^2+n^2=N$, with $\abs{m-m_0}\le2H$ and $1\le H\le R$. Then
+\[
+ \abs{m n_0-n m_0}\ll_a Q(H/R)^{1/2}.
+\]
+For a fixed base point $(m_0,n_0)$, the map
+\begin{equation}\label{change}
+ (m,n)\longmapsto(U,V)=(n n_0+a m m_0,\ m n_0-n m_0)
+\end{equation}
+is injective and takes integral representations with integral base point to integral solutions of $U^2+aV^2=Q^2$.
+\end{lemma}
+\begin{proof}
+The determinant of the linear map \eqref{change} equals $-N$. Expansion gives
+\[
+ U^2+aV^2=(n^2+am^2)(n_0^2+am_0^2).
+\]
+For $a>0$ the existence of a point forces $N>0$. Write $m=R\cos s/\sqrt a$, $n=R\sin s$ with $s\in[0,\pi/2]$, and use $t$ for the base point. With $d=\abs{s-t}$, the identity for the difference of two cosines gives
+\[
+ 2\sin^2(d/2)\le \abs{\cos s-\cos t}\le 2\sqrt a H/R .
+\]
+Thus $d\ll_a(H/R)^{1/2}$ and $\abs V=Q\abs{\sin(s-t)}/\sqrt a$ gives the result.
+
+For $a=-D<0$ and $N>0$ write $\sqrt D\,m=R\sinh s$, $n=R\cosh s$. For $N<0$ write $\sqrt D\,m=R\cosh s$, $n=R\sinh s$. The parameters are nonnegative in both cases. On $[0,\infty)$ the difference of two hyperbolic sines a distance $d$ apart is at least $\sinh d$, and the corresponding difference of hyperbolic cosines is at least $\cosh d-1$. Hence for $N>0$, $d\le 2\sqrt D H/R$. For $N<0$, $d^2/2\le 2\sqrt D H/R$. Since $H/R\le1$, both bounds give $d\ll_a(H/R)^{1/2}$, which also bounds $\sinh d$ up to a constant depending on $a$. In either case $\abs V=Q\sinh d/\sqrt D$.
+\end{proof}
+
+\begin{lemma}\label{lem:coarse}
+Let $-a$ be nonsquare, $N\ne0$, and $H\ge1$. Uniformly in $\tau$,
+\[
+ B_a(N,\tau;H)\ll_a d(\abs N)\log(2+H),
+\]
+where $d(Q)$ denotes the number of positive divisors of $Q$.
+\end{lemma}
+\begin{proof}
+It suffices to count the points in the first quadrant with $m$ in an interval of length $2H$. Reflections cover the original set by at most four such sets. Put $K=\Q(\sqrt{-a})$ and $\alpha=n+m\sqrt{-a}$. This is an algebraic integer, and its principal ideal in the ring of integers of $K$ has norm $Q=\abs N$. There are at most $d(Q)$ integral ideals of norm $Q$. Indeed a split prime of exponent $e$ in $Q$ gives $e+1$ possible distributions between the two prime ideals, an inert prime gives at most one choice, and a ramified prime gives one. Unique factorization of ideals gives the bound on multiplication over $p\mid Q$ \cite[Chapter~I]{neukirch}.
+
+Elements generating the same ideal differ by a unit. For $a>0$ the imaginary quadratic field $K$ has finitely many units. For $a=-D<0$, use the parametrizations of Lemma~\ref{lem:transfer}, now allowing all $H\ge1$. In the positive real embedding one has $n+\sqrt D\,m=R e^s$ in both cases. The diameter in $s$ of the permitted interval is $O_a(\log(2+H))$. In fact, for any two parameters in the interval, $\sinh d\le 2\sqrt D H/R$ for $N>0$ and $\cosh d-1\le 2\sqrt D H/R$ for $N<0$, and $R\ge1$. Since the element norms equal the same signed $N$, the quotient of two generators here is a positive norm-one unit. The logarithms of these units form a discrete subgroup of $\R$, by the quadratic unit theorem \cite[Chapter~I]{neukirch}. Distinct parameters from any one ideal are consequently separated by a positive constant depending only on $a$. This gives the claimed count.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:weighted}]
+The equation with $N=0$ has only the origin because $-a$ is nonsquare. Its contribution to \eqref{weighted} is at most one. Let $Q=\abs N\ge1$, take $0<\gamma<1/2$, and set
+\[
+ \sigma=\frac14-\frac{\gamma}{2}.
+\]
+First suppose $1\le H\le Q^\gamma$. Reflect into quadrants as in Lemma~\ref{lem:coarse} and choose an integral base point in each nonempty piece. Lemma~\ref{lem:transfer} sends all its points injectively to solutions of \eqref{small}, since
+\[
+ Q(H/\sqrt Q)^{1/2}\le Q^{1-\sigma}.
+\]
+For the first assertion choose $\gamma=1/16$. Then $\sigma=7/32$ and
+\[
+ 5(\sigma-2/128)=65/64>1 .
+\]
+Proposition~\ref{prop:norm} applies with $\rho=1$ and gives $B_a(N,\tau;H)\ll_a 1$ throughout this range. For the second assertion, choose $\rho$ with $\kappa<\rho<1/4$ and $\gamma>0$ so small that $\sigma>\rho$. Take $0<\varepsilon<(\sigma-\rho)/2$. Classical $abc$ supplies $\A_1(\varepsilon)$ and Proposition~\ref{prop:norm} again gives a uniform bound for $H\le Q^\gamma$.
+
+For $H>Q^\gamma$, Lemma~\ref{lem:coarse} gives $B_a(N,\tau;H)\ll_{a,\gamma,\theta} H^\theta$ for any $\theta>0$. Indeed $d(Q)\ll_t Q^t$ for each $t>0$ and $Q<H^{1/\gamma}$. For completeness the divisor bound follows by using $e+1\le 2^e\le p^{te}$ at all sufficiently large primes, and absorbing $\sup_{e\ge0}(e+1)p^{-te}$ at each of the finitely many others. Choose $t=\gamma\theta/2$ and absorb the logarithm in $H^{\theta/2}$. Combining the two ranges and taking $\theta=\lambda/2$, we obtain
+\begin{align*}
+ S_{a,\lambda}(N,\tau)
+ &\le\sum_{j\ge0}2^{-j\lambda}B_a(N,\tau;2^{j+1})
+ \ll_{a,\lambda,\gamma}\sum_{j\ge0}2^{-j\lambda/2}<\infty .
+\end{align*}
+All estimates are independent of the location of the interval.
+\end{proof}
+
+The shared radical in \eqref{budget} explains the distinction between the two parts of the theorem. Applying classical $abc$ separately to five coordinates introduces five copies of $\log\rad Q$. For squarefree $Q$ this gives $5\log Q$ on the right. The product inequality introduces only $\log Q$, and this is the coefficient exceeded by $65/64$ in the proof above.
+
+\section{Arcs on the circle and the hyperbola}
+\begin{proof}[Proof of Theorem~\ref{th:arcs} for the circle]
+Set $\delta=1/2-\eta$. If the arc contains a lattice point, fix one, denoted by $z_0$, in Gaussian integer notation $z=x+iy$. Multiplication by $\overline z_0$ is injective. For any lattice point $z$ of the arc write $z\overline z_0=U+iV$. Then
+\[
+ U^2+V^2=N^2,\qquad
+ \abs V=\abs{\operatorname{Im}((z-z_0)\overline z_0)}
+ \le \sqrt N\,\abs{z-z_0}\le C N^{1-\delta}.
+\]
+The last inequality uses only that the chord is no longer than the arc. Choose $k>1/\delta$ and then $\varepsilon>0$ small enough that $k(\delta-2\varepsilon)>1$. Vojta's conjecture implies $\A_k(\varepsilon)$, so Proposition~\ref{prop:norm} with $a=1$, $Q=N$, $\sigma=\delta$, and $\rho=1$ bounds the cardinality of the image. The estimate is uniform in the base point.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:divisors}]
+It suffices to consider $0<\delta<1$, since an increase of $\delta$ decreases the interval. If the set of divisors in question is nonempty, let $d_0$ be its least member. For every other divisor in the set write $x=d/d_0=A/B>1$ in lowest terms. These $x$ are distinct, and $A,B$ are divisors of $N$. We also have
+\begin{align*}
+ h(x)&=\log A\le\log N,\\
+ 1\le A-B&=B(x-1)\le C A N^{-\delta}.
+\end{align*}
+Choose $k$ and $0<\varepsilon<1$ with $k(\delta-\varepsilon)>1$. If the set of these $x$ has more than $b(Z)$ elements, take a tuple outside the exceptional set of $\A_k(\varepsilon)$ by Lemma~\ref{lem:grid}. The primes in all its numerators and denominators together contribute at most $\log\rad N$. Thus
+\begin{align*}
+ (1-\varepsilon)\sum_i\log A_i
+ &\le \log\rad N+\sum_i\log(A_i-B_i)+O(1)\\
+ &\le \log\rad N+\sum_i\log A_i-k\delta\log N+O(1).
+\end{align*}
+We obtain $k(\delta-\varepsilon)\log N\le\log\rad N+O(1)$, which bounds $N$ since $\rad N\le N$. Bounded $N$ contribute at most $d(N)$ points, while in the other case there are at most $1+b(Z)$ divisors. All constants are independent of $X$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:arcs} for the hyperbola]
+Reflection in the origin reduces matters to the positive branch $xy=N$. Cut the arc at $x=y$ if necessary. On each of at most two pieces the larger coordinate is a fixed coordinate, say $x$, and $x\ge\sqrt N$. Its range has diameter at most the length of the arc. With $X$ the infimum of $x$ on the piece, this gives
+\[
+ X\le x\le X+C N^\eta\le X(1+C N^{-(1/2-\eta)}).
+\]
+At a lattice point $x$ is a positive divisor of $N$ and fixes $y$. Theorem~\ref{th:divisors} with $\delta=1/2-\eta$ gives the result on both pieces.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:original}]
+On the circle the condition $\abs n<N^\eta$ places the points on two arcs about the positive and negative horizontal axes. Their lengths are at most $2\sqrt N\arcsin(N^{\eta-1/2})\le\pi N^\eta$, since $\arcsin t\le\pi t/2$ for $0\le t\le1$. Apply Theorem~\ref{th:arcs}.
+
+On the hyperbola put $\delta=1/2-\eta$ and $X=\sqrt N-N^\eta$. Whenever $N^{-\delta}\le1/2$, we have $X\ge\sqrt N/2$. The allowed $n$ are positive divisors lying between $X$ and $X+2N^\eta\le X(1+4N^{-\delta})$. Theorem~\ref{th:divisors} applies. The finitely many remaining $N$ are absorbed in the constant.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{cg} J.~Cilleruelo and A.~Granville, Lattice points on circles, squares in arithmetic progressions and sumsets of squares, in \emph{Additive Combinatorics}, CRM Proc. Lecture Notes \textbf{43}, Amer. Math. Soc., Providence, RI, 2007, 241--262.
+\bibitem{letendre} P.~Letendre, Divisors of an integer in a short interval, preprint, 2025, \href{https://arxiv.org/abs/2503.12146}{arXiv:2503.12146}.
+\bibitem{neukirch} J.~Neukirch, \emph{Algebraic Number Theory}, Grundlehren Math. Wiss. \textbf{322}, Springer, Berlin, 1999.
+\bibitem{temur} F.~Temur, Discrete fractional integrals, lattice points on short arcs, and diophantine approximation, \emph{Turkish J. Math.} \textbf{46} (2022), 2867--2889. Numbering in this paper refers to \href{https://arxiv.org/abs/2012.10784}{arXiv:2012.10784}.
+\bibitem{vojta} P.~Vojta, A more general $abc$ conjecture, \emph{Internat. Math. Res. Notices} \textbf{1998}, no.~21, 1103--1116, \href{https://arxiv.org/abs/math/9806171}{arXiv:math/9806171}.
+\end{thebibliography}
+\end{document}
+
+endstream 
+endobj
+20 0 obj
+<</Type/Filespec/F(Weighted_representations_and_short_arcs.tex)/EF<</F 19 0 R>>>>
+endobj
+21 0 obj
+<</Title(Weighted representations by quadratic forms and lattice points on short arcs)/Author(Faruk Temur)>>
+endobj
+22 0 obj
+<</Type/EmbeddedFile/Subtype/application#2Fc2pa/Length 24290>>stream
+  ^‚jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^ºjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:f8fea180-351a-4d27-aec9-fd738eeb9d19   ¨jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Îcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamekgpt-6.2-solgversionkgpt-6.2-soldwhenx2026-12-08T13:49:57.643741ZrallActionsIncludedÙ   ¶jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    vcbor•jexclusionsÅ¢estart ;œflength^‚dnamenjumbf manifestcalgfsha256dhashX T˚níYìÖ AŒTj√e—ﬁèÂﬂZ¿ÑIÑgBÛ·Ocpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:450465a2-3933-4e3e-844c-0e8886a4fccatclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:f8fea180-351a-4d27-aec9-fd738eeb9d19/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ‘…tq7≠ Á¿„x—ﬂ^5Ãy>˜ß≈2b2¢ç⁄®¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX »WUR.ù˙	5R]ã÷˘‡1◊{•¢ªëEhd;Ïhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYå0Çà	*ÜHÜ˜†Çy0Çu10	`ÜHe 0Åà*ÜHÜ˜	†yw0u
++Éø0010	`ÜHe  Ï7—œNxIïdÁ»;f“Ñè◊(A1˘Ë"ø9ÿ"Ôï	 ¿–˜†eÕ:¶20261208134958.616413Z0Ä	 å¸ı‘ˇ.Ny†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" ’“%<¬ŸΩrˆº_ßA¬TvÔa‘ò¿ ”ﬁ U‹©0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ
+ÏVS}ÌÍ€ë≤§¬Ò≥ëóPôZä˝;uh‘?Áó&4˜–™˜æ®„©O:?›ø[&°ZŒ¨Ωo`UπØÃπZWèlëæòÇ˜˙¬!A·—fFKckf¥q5.M€M∫ü"ª∏GÔ£>>˚)õUÆs«Pºˇâ¨
+åì≥•ÈÎ˘˜™≥≠¢Ï–„”uÎ≥¿˚ı¢Fp†‘ëë•·çI(Ùcª!ıuînœr•ßDhÅ’$=…Å∑kkQ¿6÷Ëj¸QÚ;MËeº`)≥ÅYØèÅ‡òë0€ô≈∏M´˙æWπ §¥duËWqvgW‚´º$äSO/»6!·R¢ÔŸœ¥N˚ÃÄ_Q‚£pDg0†Ú,‘Ãhùy1"¥µ@õÀ∏z l†«√æ¶HœÀ¥êî+Qaíîà◊òCzºI¬ÊÄåØ`K˙G	ƒoˇvC#è*∑ØÃ˜åÛÍß“ÙfW”øsÎ\öÄÌe›Ø;9l¢ìd>erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261207170839Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261207170839Z†20261214170838Z°"0 0	+020161209170839Z°#0!0	+0ñ◊·90NÕm!Eû•rªéﬂ0	*ÜHÜ˜ ÇÅ ∑‚áyÅ˛êR¢=$ù"VyZ…W6ﬁ∑œﬂî°f∫≤h0slÆøà/öÙFÓ€\∫«ê«à ƒø Ë+NßXØËÓ¸TÕÈ:¬¸∞Ù˛È´„o¶ËXZ∂óÏT˜•^∞éÌf6j“?À˙hñø]fwÆñ$ÒÔCÂ∫QÆ_4œ+–÷Ûª“ã±_öÃ—Ì˚Û 
+™L*ÒãK√àV¢RπùÂw£z7ã°Ö˚><"bñ˚úwµŸW≠_L>zeuc%<)1ÕzzÇáù≤d¨Gâ‰≠_úãec∏é:3NjØØãWQ¥¢º†o·°
+[3™‘ìÔˇëùZÃ]ËÙ„I“§Ò‘w∂¿(g≥„ˆR∞îYÎXz!QyîH3ï8ÇùÔCT;ˇ0öÂ§e€±y‚˚ûKﬁŒ∫¨(M5˛AZ¯ôˆ∫9¡_hÅ¸;-˛›[9ı8íÜ0„6¯ “$S˘wq–áª8»h¯Ã≈ß°á∆ åay£pØ¶OcP˙≠†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ˆY .›y’–gÂ`U%˝
+∏&®+µ·ÚA ≤ßøg°¯–PSEÖGÊRéœõæK(J•—`˜C˘°µ.‹|∂µ’»{$„è¡ò, †m$á≥°Ü"N,ˇˆ›°?¥F°ünOn6ÚV<√Ë≈ Ø»'Ÿ:3°Å€ú£∑_C‹€ÔÍBœCy¥)ä–m†ÆQ∑¿z‡[Åœx|…+8dv¸x.§°‰ì‰9õÄ†a≈´£†Œ\¨Â»@I9Ó\9k‹.Æ¢NnIB,∏»0«ï}8!T^ß_ˆ\0¶¸Z≠z™˚®≥b≠_f¢’˙{ÈhÕeU˘¬àªãj…OOÖ>
+endstream 
+endobj
+23 0 obj
+<</AFRelationship/C2PA_Manifest/Desc(Content Credentials)/F(Content Credentials)/EF<</F 22 0 R>>/Subtype(application/c2pa)/Type/Filespec/UF(Content Credentials)>>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000187 00000 n 
+0000000273 00000 n 
+0000000363 00000 n 
+0000000454 00000 n 
+0000000543 00000 n 
+0000000603 00000 n 
+0000007871 00000 n 
+0000008016 00000 n 
+0000017139 00000 n 
+0000017285 00000 n 
+0000027163 00000 n 
+0000027310 00000 n 
+0000038921 00000 n 
+0000039068 00000 n 
+0000050815 00000 n 
+0000050962 00000 n 
+0000060789 00000 n 
+0000060936 00000 n 
+0000080546 00000 n 
+0000080644 00000 n 
+0000080769 00000 n 
+0000105156 00000 n 
+trailer
+<</Size 24/Root 1 0 R/Info 21 0 R>>
+startxref
+105335
+%%EOF
